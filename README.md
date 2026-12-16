@@ -1,4 +1,4 @@
-iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii# Hi, I'm Supriya Dixit 👋
+# Hi, I'm Supriya Dixit 👋
 **Aspiring Data Analyst** | I turn raw data into business insights.
 
 ## 🛠️ Skills
