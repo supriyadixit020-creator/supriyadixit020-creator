@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Supriya Dixit 👋
+**Aspiring Data Analyst** | I turn raw data into business insights.
 
-<!--
-**supriyadixit020-creator/supriyadixit020-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Skills
+- **Database:** SQL Server (JOINs, CTEs, Window Functions)
+- **Analysis:** Python, Excel, Statistics
+- **Visualization:** Power BI
 
-Here are some ideas to get you started:
+## 📊 Featured Projects
+| Project | Highlight |
+|---|---|
+| [Customer Churn](https://github.com/supriyadixit020-creator/Customer-Churn-Analysis) | 7,032 telecom records analyzed |
+| [HR Attrition](https://github.com/supriyadixit020-creator/HR_ATTRITION_ANALYSIS) | 153 high-risk employees flagged |
+| [E-commerce Logistics](https://github.com/supriyadixit020-creator/Ecommerce-Order-Logistics-Analysis) | 96,478 orders analyzed |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/supriya-dixit-869786397/) | YOUR_EMAIL supriyadixit020@gmail.com
