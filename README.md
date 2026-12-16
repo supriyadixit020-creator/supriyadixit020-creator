@@ -1,4 +1,4 @@
-# Hi, I'm Supriya Dixit 👋
+iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii# Hi, I'm Supriya Dixit 👋
 **Aspiring Data Analyst** | I turn raw data into business insights.
 
 ## 🛠️ Skills
@@ -14,4 +14,4 @@
 | [E-commerce Logistics](https://github.com/supriyadixit020-creator/Ecommerce-Order-Logistics-Analysis) | 96,478 orders analyzed |
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/supriya-dixit-869786397/) | YOUR_EMAIL supriyadixit020@gmail.com
+[LinkedIn](https://www.linkedin.com/in/supriya-dixit-869786397/) | supriyadixit020@gmail.com
